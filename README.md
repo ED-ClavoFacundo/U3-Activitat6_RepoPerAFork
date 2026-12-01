@@ -36,6 +36,7 @@ Empar ha afegit el mètode que desitja: "Feliç Any Nou.  Pau i Salut per a tots
 
 
 #### AlumneFila1 PC1: 
+Facundo Clavo: he modificado el método AlumneFila1PC1() para que imprima mi nombre y una felicitación de Año Nuevo.
 
 
 #### AlumneFila1 PC2:
